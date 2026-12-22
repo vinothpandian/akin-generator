@@ -10,7 +10,7 @@ opencv-python==4.5.1.48
 orjson==3.5.0
 pandas==1.2.2
 python-dotenv==0.15.0
-python-multipart==0.0.5
+python-multipart==0.0.31
 PyYAML==5.4.1
 scipy==1.6.1
 tensorflow==2.9.3
